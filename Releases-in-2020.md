@@ -240,3 +240,4 @@
 * [v8.2.1638](https://github.com/k-takata/vim-kt/releases/tag/v8.2.1638)
 * [v8.2.1651](https://github.com/k-takata/vim-kt/releases/tag/v8.2.1651)
 * [v8.2.1657](https://github.com/k-takata/vim-kt/releases/tag/v8.2.1657)
+* [v8.2.1665](https://github.com/k-takata/vim-kt/releases/tag/v8.2.1665)
