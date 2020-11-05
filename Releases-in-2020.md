@@ -295,3 +295,4 @@
 * [v8.2.1941](https://github.com/k-takata/vim-kt/releases/tag/v8.2.1941)
 * [v8.2.1943](https://github.com/k-takata/vim-kt/releases/tag/v8.2.1943)
 * [v8.2.1947](https://github.com/k-takata/vim-kt/releases/tag/v8.2.1947)
+* [v8.2.1955](https://github.com/k-takata/vim-kt/releases/tag/v8.2.1955)
