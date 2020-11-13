@@ -302,3 +302,4 @@
 * [v8.2.1970](https://github.com/k-takata/vim-kt/releases/tag/v8.2.1970)
 * [v8.2.1975](https://github.com/k-takata/vim-kt/releases/tag/v8.2.1975)
 * [v8.2.1976](https://github.com/k-takata/vim-kt/releases/tag/v8.2.1976)
+* [v8.2.1980](https://github.com/k-takata/vim-kt/releases/tag/v8.2.1980)
