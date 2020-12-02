@@ -322,3 +322,4 @@
 * [v8.2.2069](https://github.com/k-takata/vim-kt/releases/tag/v8.2.2069)
 ## 2020-12
 * [v8.2.2072](https://github.com/k-takata/vim-kt/releases/tag/v8.2.2072)
+* [v8.2.2077](https://github.com/k-takata/vim-kt/releases/tag/v8.2.2077)
