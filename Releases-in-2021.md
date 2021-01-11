@@ -9,3 +9,4 @@
 * [v8.2.2311](https://github.com/k-takata/vim-kt/releases/tag/v8.2.2311)
 * [v8.2.2316](https://github.com/k-takata/vim-kt/releases/tag/v8.2.2316)
 * [v8.2.2320](https://github.com/k-takata/vim-kt/releases/tag/v8.2.2320)
+* [v8.2.2327](https://github.com/k-takata/vim-kt/releases/tag/v8.2.2327)
