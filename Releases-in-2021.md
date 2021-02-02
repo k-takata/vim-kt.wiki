@@ -29,3 +29,4 @@
 * [v8.2.2434](https://github.com/k-takata/vim-kt/releases/tag/v8.2.2434)
 ## 2021-02
 * [v8.2.2445](https://github.com/k-takata/vim-kt/releases/tag/v8.2.2445)
+* [v8.2.2451](https://github.com/k-takata/vim-kt/releases/tag/v8.2.2451)
