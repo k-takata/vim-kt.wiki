@@ -50,3 +50,4 @@
 * [v8.2.2541](https://github.com/k-takata/vim-kt/releases/tag/v8.2.2541)
 * [v8.2.2543](https://github.com/k-takata/vim-kt/releases/tag/v8.2.2543)
 * [v8.2.2548](https://github.com/k-takata/vim-kt/releases/tag/v8.2.2548)
+* [v8.2.2549](https://github.com/k-takata/vim-kt/releases/tag/v8.2.2549)
