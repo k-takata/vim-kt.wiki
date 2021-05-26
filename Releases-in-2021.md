@@ -136,3 +136,4 @@
 * [v8.2.2878](https://github.com/k-takata/vim-kt/releases/tag/v8.2.2878)
 * [v8.2.2879](https://github.com/k-takata/vim-kt/releases/tag/v8.2.2879)
 * [v8.2.2885](https://github.com/k-takata/vim-kt/releases/tag/v8.2.2885)
+* [v8.2.2886](https://github.com/k-takata/vim-kt/releases/tag/v8.2.2886)
