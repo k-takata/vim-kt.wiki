@@ -201,3 +201,4 @@
 * [v8.2.3231](https://github.com/k-takata/vim-kt/releases/tag/v8.2.3231)
 * [v8.2.3242](https://github.com/k-takata/vim-kt/releases/tag/v8.2.3242)
 * [v8.2.3249](https://github.com/k-takata/vim-kt/releases/tag/v8.2.3249)
+* [v8.2.3253](https://github.com/k-takata/vim-kt/releases/tag/v8.2.3253)
