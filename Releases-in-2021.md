@@ -308,3 +308,4 @@
 ## 2021-12
 * [v8.2.3709](https://github.com/k-takata/vim-kt/releases/tag/v8.2.3709)
 * [v8.2.3719](https://github.com/k-takata/vim-kt/releases/tag/v8.2.3719)
+* [v8.2.3724](https://github.com/k-takata/vim-kt/releases/tag/v8.2.3724)
