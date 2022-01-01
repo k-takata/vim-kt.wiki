@@ -1,0 +1,2 @@
+## 2022-01
+* [v8.2.3962](https://github.com/k-takata/vim-kt/releases/tag/v8.2.3962)
