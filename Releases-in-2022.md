@@ -27,3 +27,4 @@
 * [v8.2.4219](https://github.com/k-takata/vim-kt/releases/tag/v8.2.4219)
 * [v8.2.4221](https://github.com/k-takata/vim-kt/releases/tag/v8.2.4221)
 * [v8.2.4227](https://github.com/k-takata/vim-kt/releases/tag/v8.2.4227)
+* [v8.2.4236](https://github.com/k-takata/vim-kt/releases/tag/v8.2.4236)
