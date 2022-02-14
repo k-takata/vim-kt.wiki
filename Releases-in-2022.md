@@ -45,3 +45,4 @@
 * [v8.2.4341](https://github.com/k-takata/vim-kt/releases/tag/v8.2.4341)
 * [v8.2.4350](https://github.com/k-takata/vim-kt/releases/tag/v8.2.4350)
 * [v8.2.4365](https://github.com/k-takata/vim-kt/releases/tag/v8.2.4365)
+* [v8.2.4375](https://github.com/k-takata/vim-kt/releases/tag/v8.2.4375)
