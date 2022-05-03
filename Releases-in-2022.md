@@ -125,3 +125,4 @@
 ## 2022-05
 * [v8.2.4851](https://github.com/k-takata/vim-kt/releases/tag/v8.2.4851)
 * [v8.2.4854](https://github.com/k-takata/vim-kt/releases/tag/v8.2.4854)
+* [v8.2.4860](https://github.com/k-takata/vim-kt/releases/tag/v8.2.4860)
