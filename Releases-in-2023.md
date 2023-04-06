@@ -88,3 +88,4 @@
 * [v9.0.1437](https://github.com/k-takata/vim-kt/releases/tag/v9.0.1437)
 * [v9.0.1439](https://github.com/k-takata/vim-kt/releases/tag/v9.0.1439)
 * [v9.0.1440](https://github.com/k-takata/vim-kt/releases/tag/v9.0.1440)
+* [v9.0.1441](https://github.com/k-takata/vim-kt/releases/tag/v9.0.1441)
