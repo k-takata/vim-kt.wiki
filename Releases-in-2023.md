@@ -136,3 +136,4 @@
 * [v9.0.1592](https://github.com/k-takata/vim-kt/releases/tag/v9.0.1592)
 ## 2023-06
 * [v9.0.1595](https://github.com/k-takata/vim-kt/releases/tag/v9.0.1595)
+* [v9.0.1598](https://github.com/k-takata/vim-kt/releases/tag/v9.0.1598)
