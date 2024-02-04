@@ -19,3 +19,4 @@
 ## 2024-02
 * [v9.1.0067](https://github.com/k-takata/vim-kt/releases/tag/v9.1.0067)
 * [v9.1.0071](https://github.com/k-takata/vim-kt/releases/tag/v9.1.0071)
+* [v9.1.0075](https://github.com/k-takata/vim-kt/releases/tag/v9.1.0075)
