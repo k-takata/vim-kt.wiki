@@ -27,3 +27,4 @@
 * [v9.1.0095](https://github.com/k-takata/vim-kt/releases/tag/v9.1.0095)
 * [v9.1.0098](https://github.com/k-takata/vim-kt/releases/tag/v9.1.0098)
 * [v9.1.0104](https://github.com/k-takata/vim-kt/releases/tag/v9.1.0104)
+* [v9.1.0105](https://github.com/k-takata/vim-kt/releases/tag/v9.1.0105)
